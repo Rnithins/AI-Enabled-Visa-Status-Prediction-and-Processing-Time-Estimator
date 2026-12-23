@@ -9,7 +9,6 @@ Visa applicants often face long waiting times with limited visibility into how l
 - Trend analysis by visa type, country, and season
 - User-friendly web interface for inputs and results
 - Data-driven transparency based on historical patterns
-
 ## 3. System Architecture
 End-to-end flow: User submits inputs in the web UI, the frontend sends the request to the Flask backend API, input data is validated and preprocessed, features are prepared and passed to the ML model, the prediction is generated, and the UI renders the estimated days and ranges. Technologies: HTML/CSS templates for the frontend, Flask for API routing and server rendering, pandas and NumPy for data preparation, scikit-learn for model inference, and joblib for model artifact loading.
 
